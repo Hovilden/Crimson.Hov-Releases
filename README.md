@@ -11,11 +11,8 @@ Ve a la pestaña **[Releases](../../releases/latest)** y elige el instalador que
 | --- | --- | --- |
 | `Crimson.Hov_<versión>_x64-setup.exe` | Comercial (`Crimson.Hov`) | Instalador recomendado (NSIS) |
 | `Crimson.Hov_<versión>_x64_en-US.msi` | Comercial (`Crimson.Hov`) | Instalador MSI alternativo |
-| `Crimson.Hov.Paste_<versión>_x64-setup.exe` | Paste (`Crimson.Hov.Paste`) | Instalador NSIS |
-| `Crimson.Hov.Paste_<versión>_x64_en-US.msi` | Paste (`Crimson.Hov.Paste`) | Instalador MSI alternativo |
 
-- **Comercial** es la edición normal de Crimson.Hov.
-- **Paste** es la edición que permite seleccionar/copiar/pegar texto libremente en toda la interfaz; usa su propia carpeta de datos y credenciales y puede instalarse junto a la comercial.
+- Crimson.Hov es la edición comercial de la aplicación.
 - Cada release incluye `SHA256SUMS.txt` con el hash SHA-256 de los instaladores para comprobar la descarga.
 
 ## Requisitos
